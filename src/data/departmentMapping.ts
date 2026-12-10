@@ -1393,5 +1393,10 @@ export const DEPARTMENT_MAPPING = {
     "nomedepto": "VALE DO IMBÉ",
     "unidadeNegocio": "AGRICOLA",
     "divisao": "AGRICOLA"
+  },
+  "AROEIRA - SORGO": {
+    "nomedepto": "AROEIRA - SORGO",
+    "unidadeNegocio": "AGRICOLA",
+    "divisao": "AGRICOLA"
   }
 };

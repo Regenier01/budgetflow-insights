@@ -27,7 +27,8 @@ export const PASTO_PCABECA_REALIZADO: Partial<Record<MonthKey, number>> = {
   "2026-07": 126.04780949985326,
   "2026-08": 126.3703970327517,
   "2026-09": 176.91467583592535,
-  "2026-10": 118.12071370172654
+  "2026-10": 118.12071370172654,
+  "2026-11": 155.11189365261026
 };
 
 export type PastoPcabecaFazendaSeries = {
@@ -58,7 +59,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 167.01511476021645,
       "2026-08": 128.70144260924107,
       "2026-09": 223.59673891429708,
-      "2026-10": 133.22832909245122
+      "2026-10": 133.22832909245122,
+      "2026-11": 158.00028121484814
     }
   },
   "PORTEIRAS - PECUÁRIA": {
@@ -83,7 +85,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 136.6,
       "2026-08": 218.28205128205127,
       "2026-09": 238.9125,
-      "2026-10": 175.58536585365854
+      "2026-10": 175.58536585365854,
+      "2026-11": 226.8658536585366
     }
   },
   "CODORA": {
@@ -108,7 +111,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 219.5174506828528,
       "2026-08": 160.22056384742953,
       "2026-09": 119.3921200750469,
-      "2026-10": 37.7262969588551
+      "2026-10": 37.7262969588551,
+      "2026-11": 121.9167657550535
     }
   },
   "JOIA - PECUÁRIA": {
@@ -133,7 +137,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 195.64478493112173,
       "2026-08": 206.3482791285128,
       "2026-09": 115.79728070175439,
-      "2026-10": 121.0181020296215
+      "2026-10": 121.0181020296215,
+      "2026-11": 183.00173913043477
     }
   },
   "COVOA - PECUÁRIA": {
@@ -158,7 +163,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 57.24375,
       "2026-08": 6028.25,
       "2026-09": 108.83898305084746,
-      "2026-10": 619.390625
+      "2026-10": 619.390625,
+      "2026-11": 0
     }
   },
   "VERA CRUZ - PECUÁRIA": {
@@ -183,7 +189,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 61.728559176672384,
       "2026-08": 132.17016574585637,
       "2026-09": 172.21099887766553,
-      "2026-10": 71.27165685449958
+      "2026-10": 71.27165685449958,
+      "2026-11": 44.50887311446318
     }
   },
   "UNIÃO - PECUÁRIA": {
@@ -208,7 +215,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 145.67883211678833,
       "2026-08": 173.3747276688453,
       "2026-09": 860.5076452599388,
-      "2026-10": 316.16831683168317
+      "2026-10": 316.16831683168317,
+      "2026-11": 358.0833333333333
     }
   },
   "CANADÁ - PECUÁRIA": {
@@ -233,7 +241,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 48.90360169491525,
       "2026-08": 106.04545454545455,
       "2026-09": 441.63174603174605,
-      "2026-10": 178.24761904761905
+      "2026-10": 178.24761904761905,
+      "2026-11": 300.41639344262296
     }
   },
   "GOTEJO - PECUÁRIA": {
@@ -258,7 +267,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 0,
       "2026-08": 0,
       "2026-09": 0,
-      "2026-10": 0
+      "2026-10": 0,
+      "2026-11": 0
     }
   },
   "CENTRO COMERCIAL DE TOUROS": {
@@ -283,7 +293,8 @@ export const PASTO_PCABECA_POR_FAZENDA: Record<string, PastoPcabecaFazendaSeries
       "2026-07": 1122.5745856353592,
       "2026-08": 664.159493670886,
       "2026-09": 443.4333023255814,
-      "2026-10": 520.7682783018868
+      "2026-10": 520.7682783018868,
+      "2026-11": 504.0370870870871
     }
   }
 };

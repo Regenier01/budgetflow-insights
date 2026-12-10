@@ -2102,5 +2102,97 @@ export const COST_CENTER_MAPPING = {
   "DESPESAS TRIBUTARIAS": {
     "centroCusto": "DESPESAS TRIBUTARIAS",
     "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "CONFRATERNIZACOES FESTA DE FINAL DE ANO 2026": {
+    "centroCusto": "CONFRATERNIZACOES FESTA DE FINAL DE ANO 2026",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "TRATOR JOHN DEERE 5705": {
+    "centroCusto": "TRATOR JOHN DEERE 5705",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M890 - PULVERIZADOR COLUMBIA 2000 LTS": {
+    "centroCusto": "M890 - PULVERIZADOR COLUMBIA 2000 LTS",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M80 - PÁ CARREGADEIRA MF 86 HS": {
+    "centroCusto": "M80 - PÁ CARREGADEIRA MF 86 HS",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M578 - PULVERIZADOR ATONIZADOR FM COPLING": {
+    "centroCusto": "M578 - PULVERIZADOR ATONIZADOR FM COPLING",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M4968 - DISTRIBUIDOR DE CALCARIO DCCO 5500 MC": {
+    "centroCusto": "M4968 - DISTRIBUIDOR DE CALCARIO DCCO 5500 MC",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M6261 - CARRETA AGRÍCOLA DE MADEIRA M6261": {
+    "centroCusto": "M6261 - CARRETA AGRÍCOLA DE MADEIRA M6261",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M5749 - CARRETA AGRÍCOLA M5749": {
+    "centroCusto": "M5749 - CARRETA AGRÍCOLA M5749",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M5652 - GUINCHO AGRICOLA HIDR. GIRATÓRIO BITOLA REGULAVEL": {
+    "centroCusto": "M5652 - GUINCHO AGRICOLA HIDR. GIRATÓRIO BITOLA REGULAVEL",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M5148 - CARRETÃO AGRICOLA DE MADEIRA": {
+    "centroCusto": "M5148 - CARRETÃO AGRICOLA DE MADEIRA",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M5093 - CARRETA AGRICOLA DE MADEIRA": {
+    "centroCusto": "M5093 - CARRETA AGRICOLA DE MADEIRA",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M4770 - CARRETA AGRICOLA DE MADEIRA": {
+    "centroCusto": "M4770 - CARRETA AGRICOLA DE MADEIRA",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M4750 - CARRETA AGRICOLA DE MADEIRA": {
+    "centroCusto": "M4750 - CARRETA AGRICOLA DE MADEIRA",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M441 - ROÇADEIRA DE ARRASTO TOMADA DE FORÇA": {
+    "centroCusto": "M441 - ROÇADEIRA DE ARRASTO TOMADA DE FORÇA",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M439 - GRADE ARADORA 20 DISCOS": {
+    "centroCusto": "M439 - GRADE ARADORA 20 DISCOS",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M329 - CARRETA AGRICOLA DE MADEIRA": {
+    "centroCusto": "M329 - CARRETA AGRICOLA DE MADEIRA",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M101264 - TRATOR AGRÍCOLA CASE IH 220": {
+    "centroCusto": "M101264 - TRATOR AGRÍCOLA CASE IH 220",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M101263 - TRATOR AGRICOLA CASE IH PUMA 230": {
+    "centroCusto": "M101263 - TRATOR AGRICOLA CASE IH PUMA 230",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "CAMIONETE L 200 TRITTON GLS 2.4 D 4X4 AT": {
+    "centroCusto": "CAMIONETE L 200 TRITTON GLS 2.4 D 4X4 AT",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M7149 - CARRETAO AGRICOLA DE METAL M7149": {
+    "centroCusto": "M7149 - CARRETAO AGRICOLA DE METAL M7149",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M6742 - CARRETAO AGRICOLA DE METAL M6742": {
+    "centroCusto": "M6742 - CARRETAO AGRICOLA DE METAL M6742",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "M6140 - DISTRIBUIDOR DE CALCARIO PICCIN MASTER 5500": {
+    "centroCusto": "M6140 - DISTRIBUIDOR DE CALCARIO PICCIN MASTER 5500",
+    "unidadeNegocio": "NÃO IDENTIFICADO"
+  },
+  "F53T2 SORGO SEMENTE A DEFINIR SORGO 12/2026 Ciclo:2503": {
+    "centroCusto": "F53T2 SORGO SEMENTE A DEFINIR SORGO 12/2026 Ciclo:2503",
+    "unidadeNegocio": "AGRÍCOLA - SORGO"
   }
 };

@@ -875,5 +875,131 @@ export const ESTOQUE_PECUARIA_SNAPSHOTS: EstoquePecuariaSnapshot[] = [
     ],
     "totalQuantidadeDepartamentos": 37118,
     "sourceFile": "Estoque 10.2026.xlsx"
+  },
+  {
+    "fileName": "Estoque 11.2026.xlsx",
+    "mesKey": "2026-11",
+    "mesLabel": "novembro/2026",
+    "mesShort": "Nov",
+    "departamentos": [
+      {
+        "departamento": "Fazenda Vera Cruz - Furnas",
+        "quantidade": 2254
+      },
+      {
+        "departamento": "Confinamento",
+        "quantidade": 14246
+      },
+      {
+        "departamento": "Fazenda Porteiras",
+        "quantidade": 82
+      },
+      {
+        "departamento": "Fazenda Codora",
+        "quantidade": 841
+      },
+      {
+        "departamento": "Fazenda Jóia Bonópolis",
+        "quantidade": 5554
+      },
+      {
+        "departamento": "Fazenda Covoá",
+        "quantidade": 119
+      },
+      {
+        "departamento": "Fazenda Bandeirantes",
+        "quantidade": 7112
+      },
+      {
+        "departamento": "Fazenda Jóia Mutunópolis",
+        "quantidade": 4796
+      },
+      {
+        "departamento": "Centro Comercial de Touros",
+        "quantidade": 333
+      },
+      {
+        "departamento": "Fazenda União",
+        "quantidade": 204
+      },
+      {
+        "departamento": "Fazenda Canadá",
+        "quantidade": 610
+      },
+      {
+        "departamento": "Fazenda Aroeira",
+        "quantidade": 813
+      }
+    ],
+    "categorias": [
+      {
+        "categoria": "MATRIZES",
+        "custoMedio": 2453.405764396348
+      },
+      {
+        "categoria": "REPRODUTORES",
+        "custoMedio": 8378.33123628246
+      },
+      {
+        "categoria": "BEZERROS ATÉ 1 ANO",
+        "custoMedio": 4269.319974019304
+      },
+      {
+        "categoria": "BEZERRAS ATÉ 1 ANO",
+        "custoMedio": 3434.1913080280056
+      },
+      {
+        "categoria": "BEZERROS DE 1 A 2 ANOS",
+        "custoMedio": 4984.5195297691935
+      },
+      {
+        "categoria": "BEZERRAS DE 1 A 2 ANOS",
+        "custoMedio": 3408.3807939110156
+      },
+      {
+        "categoria": "NOVILHOS DE 24 A 36 MESES",
+        "custoMedio": 5723.989859830911
+      },
+      {
+        "categoria": "NOVILHAS DE 24 A 36 MESES",
+        "custoMedio": 4817.983136120033
+      },
+      {
+        "categoria": "NOVILHOS + 36 MESES",
+        "custoMedio": 8959.422496800138
+      },
+      {
+        "categoria": "CONFINAMENTO",
+        "custoMedio": 6438.12253322183
+      }
+    ],
+    "insumos": [
+      {
+        "nome": "Palha de milho",
+        "quantidadeKg": 3404090,
+        "valorTotal": 530900.24,
+        "precoKg": 0.15595951928415525
+      },
+      {
+        "nome": "Grãos Reidratados",
+        "quantidadeKg": 6403101,
+        "valorTotal": 5192297.11,
+        "precoKg": 0.8109035153435812
+      }
+    ],
+    "recria": [
+      {
+        "categoria": "MACHO RECRIA",
+        "quantidade": 16272,
+        "custoMedio": 4732.458954368466
+      },
+      {
+        "categoria": "FEMEA RECRIA",
+        "quantidade": 4508,
+        "custoMedio": 3533.964096533113
+      }
+    ],
+    "totalQuantidadeDepartamentos": 36964,
+    "sourceFile": "Estoque 11.2026.xlsx"
   }
 ];
