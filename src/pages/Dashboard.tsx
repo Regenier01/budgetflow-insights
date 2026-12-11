@@ -15,7 +15,7 @@ import { useMemo, useState } from 'react';
 import { toast } from 'sonner';
 
 /** Mês exportado pelo botão mensal da Análise de Desvios. */
-const DEVIATION_MONTHLY_EXPORT_MONTH: MonthKey = '2026-10';
+const DEVIATION_MONTHLY_EXPORT_MONTH: MonthKey = '2026-11';
 
 export default function Dashboard() {
   const accounts = useBudgetStore((s) => s.accounts);
